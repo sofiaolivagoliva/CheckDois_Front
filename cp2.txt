@@ -1,0 +1,8 @@
+- RM576524 – SOFIA OLIVEIRA GONÇALVES - sofiaolivagoliva - 1TDSPA
+- RM574491 – MARINA SANTANA QUEIROZ - marinasantanaq - 1TDSPA
+- RM575649 – JÚLIO BERNARDES DA SILVA - JulioSilva101 - 1TDSPA
+- RM575635 – RAFAEL MADEIRA GOMES RIBEIRO - Ribeir0296 - 1TDSPA
+- RM576314 – ENRIQUE TRINDADE FERREIRA SILVA - enriquetrindade - 1TDSPA
+
+-Link do repositório:
+https://github.com/sofiaolivagoliva/CheckDois_Front/tree/41d468350a0c7faccca6b509bc51c8bc5a21315d
