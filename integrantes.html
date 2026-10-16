@@ -6,3 +6,143 @@ INTEGRANTES DO GRUPO
 - RM575635 – RAFAEL MADEIRA GOMES RIBEIRO
 - RM576314 – ENRIQUE TRINDADE FERREIRA SILVA
 -->
+
+<!DOCTYPE html>
+<html lang=" pt-br">
+<!--
+METAS: informações para o site/viewport:
+link com o css/style.css.
+Para futuramente/lançamento na internet:
+robots"index,follow": destinado para aba de pesquisa, mecanismos de busca(google,..) possa apresentar resultados,e Follow: os mecanismos tenham acesso aos links.
+property: dados do cartão de compartilhamento.
+-->
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale= 1.0">
+        <title>Conecta Campus | Integrantes</title>
+        <meta name="robots" content="index,follow">
+        <meta property="og:title" content="Conecta-Campus- Integrantes">
+        <meta property="og:description" content="Conheça a fundo os espaços, ambientes e serviços disponíveis no Conecta Campus.">
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+<!--Início do cabeçalho, criando id único para cada etapa, destinado ao CSS.
+acrescentando um ícone de seleção href="./index.html#topo", atualizando a página e voltando ao topo, com uma âncora ligando no "<body id="topo">"".-->
+    <body id="topo">
+        <header class="cabecalho">
+            <div class="container cabecalho-links">
+                <a
+                    class="logo"
+                    href="./index.html#topo"
+                    aria-label="Conecta Campus - Página Inicial"
+                >
+                    <img src="./favicon/logo.svg" alt="Logo da Conecta Campus">
+                </a>
+                    
+                <nav>
+                    <ul class="navegacao">
+                        <li><a aria-current="page" href="./integrantes.html">Integrantes</a></li>
+                        <li><a href="./index.html">Início</a></li>
+                        <li><a href="./detalhes.html">Detalhes</a></li>
+                        <li><a href="./locais.html">Locais</a></li
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+        <main id="inicio">
+            <section class="hero" aria-labelledby="titulo-principal">
+                <div class="container hero-conteudo">
+                    <h1 id="titulo-principal">Conecta Campus</h1>
+                    <p class="hero-texto">
+                        Nosso objetivo é criar profissionais prontos e seguros para o mercado de trabalho. A Conecta Campus tem duas
+                        funcionalidades diferentes, mas com o mesmo propósito. 
+                    </p>
+                    <p>Separamos o Campus entre produção e lazer.</p>
+                    <p>Navegue e descubra mais sobre a nossa estrutura e serviços!</p>
+                </div>
+            </section>
+<!--Início do conteúdo príncipal com area label para acessibilidade,
+etiquetas e imagens para ajudar na leitura e permanecimento do usuário na página/conteúdo.-->
+            <section aria-label="Descrição de salas e laboratórios">
+                <h2>Salas de Aula</h2>
+                <p class="etiqueta">Área destinada à produção</p>
+                <img src="IIIMAAGEM" alt="Salas de Aula, amplas, com paredes brancas, cadeiras, mesas e computadores.">
+                <p>O Campus oferece salas amplas e arejadas, equipadas com máquinas potentes,
+                    ar-condicionado regulável e cadeiras ergonômicas.
+                    
+                    Além da qualidade dos equipamentos,a montagem e a organização das salas são planejadas
+                    para favorecer o trabalho dos professores e manter a atenção dos alunos,
+                    sem tornar o ambiente cansativo.
+                    Todas as salas seguem o mesmo padrão, com janelas amplas, paredes brancas e iluminação clara,
+                    proporcionando um ambiente agradável para o aprendizado.
+                </p>
+                
+                <h3>Laboratorios</h3>
+                <img src="IIIMAAGEM" alt="laboratorio">
+                <p>Nossos laboratórios são exclusivos para alunos de todos os cursos e turnos do Campus,
+                    podendo ser utilizados em qualquer dia e horário, sem a necessidade de agendamento.
+                </p>
+                <p>No entanto, o funcionamento das salas acompanha o horário de funcionamento do Campus.
+                    Por isso, é importante ficar atento aos dias e horários de abertura e fechamento.
+                </p>
+            </section>
+            
+            <section class="refeitorio" aria-label="Descrição do refeitório">
+                <h4>Refeitório</h4>
+                <p class="etiqueta">Área destinada ao lazer</p>
+                <img src="IIIMAAGEM" alt="Refeitório">
+                <p>
+                    Destinado ao lazer, relaxamento e ao estímulo do networking, nosso refeitório oferece um ambiente aconchegante e espaçoso.
+                    Nesse espaço, você encontra cadeiras, pufes e almofadas para descansar e interagir com outros alunos, além de uma cafeteria com totens de autoatendimento à disposição para agilizar os pedidos.
+                </p>
+                <a class="botao" href="./locais.html">Explorar locais</a>
+            </section>
+<!--Campo de preenchimento, destinado à criar um vínculo com o campus.
+Uso de area-label, por não haver um Título específico com "id=Título" e classes para estilização.-->
+            <article class="contato" aria-label="Área de preenchimento para contato com o campus">
+                <form>
+                    <fieldset>
+                        <legend>Vínculo</legend>
+                        
+                        <div class="container_contato">
+                            <p class="etiqueta_contato">Receba novidades via email</p>
+                            <label for="nome">Nome:</label>
+                            <input
+                                type="text" name="nome" id="nome" placeholder="Digite seu nome"/>
+                        </div>
+                        <div>
+                            <label for="email">E-mail:</label>
+                            <input type="email" name="email" placeholder="Digite seu email" />
+                        </div>
+                        <div>
+                            <label for="comentário">comentário:</label>
+                            <textarea
+                            name="comentario"
+                            placeholder="Digite seu comentário"
+                            ></textarea>
+                        </div>
+                        <div>
+                            <input type="submit" name="enviar" value="Enviar" />
+                        </div>
+                    </fieldset>
+                </form>
+            </article>
+        </main>
+<!--Rodapé contendo, nomes do grupo + link direcionado para "integrantes", &copy,
+e aria-label: apontar a etapa "Rodapé do site"-->
+        <footer class="rodape" aria-label="Rodapé do site com nome dos integrantes e ano de atualização">
+            <div class="container_rodape">
+                <p class="etiqueta">Nome dos integrantes</p>
+                <p>Rafael Madeira Gomes Ribeiro -  RM575635
+                    Enrique Trindade Ferreira Silva – RM 576314
+                    Júlio Bernardes da Silva – RM 575649
+                    Sofia Oliveira Goncalves - RM576524
+                    Marina Santana Queiroz – RM574491</p>
+                    <p>Para mais informações acesse a página "integrantes."</p>
+                <a class="botao" href="./integrantes.html">Integrantes</a>
+                <p>&copy; 2026 Conecta Campus</p>
+            </div>
+        </footer>
+    </body>
+
+</html>
