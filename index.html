@@ -9,25 +9,32 @@ INTEGRANTES DO GRUPO
 
 <!DOCTYPE html>
 <html lang=" pt-br">
-
+<!--
+METAS: informações para o site/viewport:
+robots: destinado a area de pesquisa "index,follow", property: cartão de compartilhamento
+e link com o css/style.css.
+-->
     <head>
+        <meta charset="UTF-8"/>
         <meta name="viewport" content="width=device-width, initial-scale= 1.0">
         <title>Conecta Campus | Home Page</title>
         <meta name="robots" content="index,follow">
         <meta property="og:title" content="Conecta-Campus_Home Page">
-        <meta property="og:description"
-            content="Conheça a Conecta Campus e descubra informações importantes sobre sua faculdade, seus espaços e os serviços disponíveis para você.">
+        <meta property="og:description" content="Conheça mais sobre os Locais e serviços da Conecta Campus">
         <link rel="stylesheet" href="./css/style.css">
     </head>
 
     <body id="topo">
         <header class="cabecalho">
             <div class="container cabecalho-links">
-                <a 
+                <a
                     class="logo"
-                    href="./index.html#topo" aria-label="Conecta Campus - Página Inicial">
+                    href="./index.html#topo"
+                    aria-label="Conecta Campus - Página Inicial"
+                >
                     <img src="./favicon/logo.svg" alt="Logo da Conecta Campus">
-                    <aria-label="Início da página">
+                </a>
+                    
                 <nav>
                     <ul class="navegacao">
                         <li><a aria-current="page" href="./index.html">Home</a></li>
@@ -38,51 +45,55 @@ INTEGRANTES DO GRUPO
                 </nav>
             </div>
         </header>
-
-        <main>
-            <section>
-                <h1>Conecta Campus</h1>
-                <p>
-                    Nosso objetivo é criar profissionais prontos e seguros para o mercado de trabalho. A Conecta Campus tem duas
-                    funcionalidades diferentes, mas com o mesmo propósito. 
-                </p>
-                <p>
-                    Separamos o Campus entre produção e lazer.
-                </p>
-                <p>
-                    Navegue e descubra mais sobre a nossa estrutura e serviços!
-                </p>
+        
+        <main id="inicio">
+            <section class="hero" aria-labelledby="titulo-principal">
+                <div class="container hero-conteudo">
+                    <p class="etiqueta">Área destinada à produção</p>
+                    <h1 id="titulo-principal">Conecta Campus</h1>
+                    <p class="hero-texto">
+                        Nosso objetivo é criar profissionais prontos e seguros para o mercado de trabalho. A Conecta Campus tem duas
+                        funcionalidades diferentes, mas com o mesmo propósito. 
+                    </p>
+                    <p>Separamos o Campus entre produção e lazer.</p>
+                    <p>Navegue e descubra mais sobre a nossa estrutura e serviços!</p>
+                </div>
             </section>
-
+                
             <section>
                 <h2>Salas de Aula</h2>
-                <img src="IIIMAAGEM" alt="laboratorio">
+                <p class="etiqueta">Área destinada à produção</p>
+                <img src="IIIMAAGEM" alt="Salas de Aula, amplas, com paredes brancas, cadeiras, mesas e computadores.">
                 <p>O Campus oferece salas amplas e arejadas, equipadas com máquinas potentes,
                     ar-condicionado regulável e cadeiras ergonômicas.
-
+                    
                     Além da qualidade dos equipamentos,a montagem e a organização das salas são planejadas
                     para favorecer o trabalho dos professores e manter a atenção dos alunos,
                     sem tornar o ambiente cansativo.
                     Todas as salas seguem o mesmo padrão, com janelas amplas, paredes brancas e iluminação clara,
                     proporcionando um ambiente agradável para o aprendizado.
                 </p>
-                <img src="IMAAAGEM" alt="Sala de aula, ampla, com computadores e mesas direcionadas à area do professor">
+                
                 <h3>Laboratorios</h3>
                 <img src="IIIMAAGEM" alt="laboratorio">
                 <p>Nossos laboratórios são exclusivos para alunos de todos os cursos e turnos do Campus,
                     podendo ser utilizados em qualquer dia e horário, sem a necessidade de agendamento.
                 </p>
-                <p>
-                    No entanto, o funcionamento das salas acompanha o horário de funcionamento do Campus.
+                <p>No entanto, o funcionamento das salas acompanha o horário de funcionamento do Campus.
                     Por isso, é importante ficar atento aos dias e horários de abertura e fechamento.
                 </p>
             </section>
-            <h4>Refeitório</h4>
-            <img src="IIIMAAGEM" alt="Refeitório">
-            <p>
-                Distinada ao lazer, relaxamento e estímulo ao networking. Temos como refeitório, um ambiente aconchegante e espaçoso.
-                Neste belo espaço, temos cadeiras, pufs e almofadas, junto de uma cafeteria com totens a disposição para agilizar os pedidos.
-            </p>
+            
+            <article class="refeitorio">
+                <h4>Refeitório</h4>
+                <p class="etiqueta">Área destinada ao lazer</p>
+                <img src="IIIMAAGEM" alt="Refeitório">
+                <p>
+                    Destinado ao lazer, relaxamento e ao estímulo do networking, nosso refeitório oferece um ambiente aconchegante e espaçoso.
+                    Nesse espaço, você encontra cadeiras, pufes e almofadas para descansar e interagir com outros alunos, além de uma cafeteria com totens de autoatendimento à disposição para agilizar os pedidos.
+                </p>
+                <a class="botao" href="./locais.html">Explorar locais</a>
+            </article>
         </main>
 
     <footer>
