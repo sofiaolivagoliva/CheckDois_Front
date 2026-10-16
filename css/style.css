@@ -6,3 +6,8 @@ INTEGRANTES DO GRUPO
 - RM575635 – RAFAEL MADEIRA GOMES RIBEIRO
 - RM576314 – ENRIQUE TRINDADE FERREIRA SILVA
 */
+img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+}
