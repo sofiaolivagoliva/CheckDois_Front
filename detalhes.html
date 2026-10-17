@@ -29,19 +29,11 @@ property: dados do cartão de compartilhamento.
 <!--Início do cabeçalho, criando id único para cada etapa, destinado ao CSS.
 acrescentando um ícone de seleção "index.html", atualizando a página e voltando ao topo, com uma âncora.-->
     <body id="topo">
-        
-        <div class="fundo-personagens">
-            <img class="boneco-esquerdo"
-                src="./img/boneco_.jpg"
-                alt="">
-
-            <img class="boneco-direito"
-                src="./img/boneco_.jpg"
-                alt="">
+        <div class="fundo">
+            <img class="fundo-img" src="./img/fundo.jpg" alt="">
         </div>
-  
         <header class="cabecalho">
-            <div class="container cabecalho-links">
+            <div class="container-logo">
                 <a
                     class="logo"
                     href="./index.html#topo"
@@ -49,11 +41,18 @@ acrescentando um ícone de seleção "index.html", atualizando a página e volta
                 >
                     <img src="./favicon/logo.svg" alt="Logo da Conecta Campus">
                 </a>
-                    
-                <nav>
-                    <ul class="navegacao">
+            </div>
+            <div>       
+                <nav class="campo_navegacao">
+                    <ul class="navegacao-esquerda">
                         <li><a aria-current="page" href="./detalhes.html">Detalhes</a></li>
                         <li><a href="./locais.html">Locais</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div>
+                <nav>   
+                    <ul class="navegacao-direita">
                         <li><a href="./index.html">Início</a></li>
                         <li><a href="./integrantes.html">Integrantes</a></li>
                     </ul>
@@ -77,54 +76,58 @@ etiquetas e imagens para ajudar na compreensão e permanecimento do usuário na 
                     <p>O espaço também prioriza a acessibilidade, contando com rampas, corrimãos e alarmes de auxílio nos banheiros.</p>
                 </div>
                 <p class="etiqueta">Para voltar à primeira página, basta clicar em "Início"</p>
-                <a class="botao" href="./index.html">Início</a>
+                <a class="primeiro-sub" href="./index.html">Início</a>
             </section>           
 <!--Campo de preenchimento, destinado à criar um vínculo com o campus.
 Uso de area-label, por não haver um Título específico com "id=Título" e classes para estilização.-->
-            <article class="contato" aria-label="Área de preenchimento para contato com o campus">
-                <form>
-                    <fieldset>
-                        <legend>Vínculo</legend>
-                        
-                        <div class="container_contato">
-                            <p class="etiqueta_contato">Receba novidades via email</p>
-                            <label for="nome">Nome:</label>
-                            <input
-                                type="text" name="nome" id="nome" placeholder="Digite seu nome"/>
-                        </div>
-                        <div>
-                            <label for="email">E-mail:</label>
-                            <input type="email" name="email" placeholder="Digite seu email" />
-                        </div>
-                        <div>
-                            <label for="comentário">comentário:</label>
-                            <textarea
-                            name="comentario"
-                            placeholder="Digite seu comentário"
-                            ></textarea>
-                        </div>
-                        <div>
-                            <input type="submit" name="enviar" value="Enviar" />
-                        </div>
-                    </fieldset>
-                </form>
-            </article>
+            <div class="contato">
+                <article aria-label="Área de preenchimento para contato com o campus">
+                    <form>
+                        <fieldset>
+                            <legend class="primeiro-sub">Vínculo</legend>
+                            
+                            <div class="container_contato">
+                                <p class="etiqueta_contato">Receba novidades via email</p>
+                                <label for="nome">Nome:</label>
+                                <input
+                                    type="text" name="nome" id="nome" placeholder="Digite seu nome"/>
+                            </div>
+                            <div>
+                                <label for="email">E-mail:</label>
+                                <input type="email" name="email" placeholder="Digite seu email" />
+                            </div>
+                            <div>
+                                <label for="comentário">comentário:</label>
+                                <textarea
+                                name="comentario"
+                                placeholder="Digite seu comentário"
+                                ></textarea>
+                            </div>
+                            <div>
+                                <input type="submit" name="enviar" value="Enviar" />
+                            </div>
+                        </fieldset>
+                    </form>
+                </article>
+            </div>
         </main>
 <!--Rodapé contendo, nomes do grupo + link direcionado para "integrantes", &copy,
 e aria-label: apontar a etapa "Rodapé do site"-->
-        <footer class="rodape" aria-label="Rodapé do site com nome dos integrantes e ano de atualização">
-            <div class="container_rodape">
-                <p class="etiqueta">Nome dos integrantes</p>
-                <p>Rafael Madeira Gomes Ribeiro -  RM575635
-                    Enrique Trindade Ferreira Silva – RM 576314
-                    Júlio Bernardes da Silva – RM 575649
-                    Sofia Oliveira Goncalves - RM576524
-                    Marina Santana Queiroz – RM574491</p>
-                    <p>Para mais informações acesse a página "integrantes."</p>
-                <a class="botao" href="./integrantes.html">Integrantes</a>
-                <p>&copy; 2026 Conecta Campus</p>
-            </div>
-        </footer>
+        <div class="caixa-rodape">
+            <footer class="rodape" aria-label="Rodapé do site com nome dos integrantes e ano de atualização">
+                <div class="container_rodape">
+                    <p class="etiqueta">Nome dos integrantes</p>
+                    <p>Rafael Madeira Gomes Ribeiro -  RM575635
+                        Enrique Trindade Ferreira Silva – RM 576314
+                        Júlio Bernardes da Silva – RM 575649
+                        Sofia Oliveira Goncalves - RM576524
+                        Marina Santana Queiroz – RM574491</p>
+                        <p>Para mais informações acesse a página "integrantes."</p>
+                    <a class="botao" href="./integrantes.html">Integrantes</a>
+                    <p>&copy; 2026 Conecta Campus</p>
+                </div>
+            </footer>
+        </div>
     </body>
 
 </html>
