@@ -175,10 +175,6 @@ flex-direction: column". column (coluna) em  linha.*/
         display: block;
     }
 
-    .boneco {
-        width: 300px;
-        max-width: none;
-    }
 }
 
 /* Telas a partir de 425px
