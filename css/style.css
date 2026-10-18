@@ -81,7 +81,9 @@ display: flex; : vai ajudar a conter tudo dentro dele, como a ncora.*/
   width: 80px;
 }
 
-
+.detalhes:hover {
+  color: #4f47df;
+}
 
 
 /*Estilização da navegação.*/
