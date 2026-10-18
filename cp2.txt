@@ -3,6 +3,4 @@
 - RM575649 – JÚLIO BERNARDES DA SILVA - JulioSilva101 - 1TDSPA
 - RM575635 – RAFAEL MADEIRA GOMES RIBEIRO - Ribeir0296 - 1TDSPA
 - RM576314 – ENRIQUE TRINDADE FERREIRA SILVA - enriquetrindade - 1TDSPA
-
--Link do repositório:
 https://github.com/sofiaolivagoliva/CheckDois_Front
