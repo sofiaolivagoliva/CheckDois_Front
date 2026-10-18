@@ -5,4 +5,4 @@
 - RM576314 – ENRIQUE TRINDADE FERREIRA SILVA - enriquetrindade - 1TDSPA
 
 -Link do repositório:
-https://github.com/sofiaolivagoliva/CheckDois_Front/tree/41d468350a0c7faccca6b509bc51c8bc5a21315d
+https://github.com/sofiaolivagoliva/CheckDois_Front
