@@ -30,7 +30,7 @@ body {
 /* Cabeçalho */
 /*z-index: -1; : para ficar atrás de tudo.*/
 .fundo{
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
