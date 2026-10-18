@@ -87,9 +87,18 @@ display: flex; : vai ajudar a conter tudo dentro dele, como a ncora.*/
 /*Estilização da navegação.*/
 header a{
     text-decoration: none;
-    color: #231d86;
+    color: blue;
 }
 
+.navegacao-esquerda a,
+.navegacao-direita a {
+  transition: color 0.3s ease; 
+}
+
+.navegacao-esquerda a:hover,
+.navegacao-direita a:hover {
+  color: blueviolet;
+}
 
 /* Escalonar todas as imagens, contendo o logo.*/
 img {
